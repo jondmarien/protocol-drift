@@ -1,0 +1,35 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {},
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "s3://vida-prod-gitrepo/webdev-git/310519663456947931/FeuwHvR5YXZR4ZGUFW5gNE",
+    "access_key_id": "ASIAZV3A2ECZL4Z7HUO6",
+    "secret_access_key": "rCaG6mnbh1N3MzuyfkzH40pV4xxHmBHpFpTydXjX",
+    "session_token": "IQoJb3JpZ2luX2VjEKX//////////wEaCXVzLWVhc3QtMSJHMEUCIQD32uH/1WoC0eSwj1vAH/L/hzluixoWRj5mLrkGE1e9zgIgUcdUmJv+shL+K+9lqXDUYIyy/OL+W0mKxYK89lYa7yUq9gMIbhAEGgw2NjUzODYwOTg4NjYiDDPOaEDlGu6XL+ORTirTAyDsM5M8q0etiBl989YTbkDLdqNebvuAz4ePubwuHGeWoUnf6kCCHAJHPDnmgl+QhOs+Q/8rdBiWVscqP/VpHkww3X8nSqNiRqnW1NCr2sGa6igOhGsdapp7ncmyjfGRlTLsnc9jsxjDfQ1789lVIeQ+W6GGVHiV2pkpc265Pby8/kw5FWLxT2iDjqdUb+1G9KKx64Rqwj9rxeMtd9CbL5NS3YR/L7BCTaE/vBqrCP26DSktTmb0gdT5k0VvlbEi+hHXWIUMxOBDdfKxEol2pGqYYoLLy+44dX3db5m8qU/Dm39dQ70+8aREtqfc0P4n1KzzyP1krzTBnVb43FbvkZ6G89yp62bHQkFkSH72nWjJAWRSRZdS4cHeKe8Hbj5RqP5elcZrM04zQ6XoNIIAfSb8wnHmEBjA2ZG4UeH6bobDZ3meDJEOviAI/sIaYGcO6DG0fwf6SG2wgeOJrKIhNYxESW57cLo/1w35avDSGGRKaQBzATfppNr7CFfQGezzZUIXAxyySqsBRZ7BhHV3CvYhQATfUWJGvpeur6NbwlA+Xs91wCKOf3WERfKURDFF+vVXJdnObTDSA4ed1Z2wSxJGevG0aG2uBTDEgAk24Ldbbt0kMODAmtAGOp0BM48ssMsZgY39z6HWWrUXR4PLC9N8hpoA5mv3ZAu1VlD/4xCExtBgrxYQF+EINLgYVrSNLFE8UZ/uj1RLtMoa1fuJx7DWhsrtH5Gz1BQS4WKrWQ6iLcRtvqgZV/lzsunNHYkfz7Lw/FYHEf31isT6g5ka14hs+N5BMVc1f9UgS5t8E0vfnTBy/aRdLPRWwWvo+gAJqwT7aB2bOdtXfA==",
+    "expiration": "2026-05-15T16:26:08.000Z"
+  },
+  "name": "protocol-drift-guide",
+  "path": "/home/ubuntu/protocol-drift-guide",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "XDfs3m3TbiqVf9Rew67rad",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "ebiVBfKLiSpFXpVDPVVje4",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "Jon Marien",
+    "OWNER_OPEN_ID": "KaiGzTUGi2NQkDdfNBVyEi",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "fe68ae68-bd04-473d-b477-bac2aabd8a6f",
+    "VITE_APP_ID": "FeuwHvR5YXZR4ZGUFW5gNE",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "Protocol Drift Interactive CTF Guide",
+    "VITE_FRONTEND_FORGE_API_KEY": "axa48QUh5RChV4c2bzr3CV",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
